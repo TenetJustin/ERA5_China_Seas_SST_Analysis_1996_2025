@@ -1,0 +1,8 @@
+*.nc
+*.mat
+*.asv
+*.grib
+data/raw/
+data/processed/
+.DS_Store
+Thumbs.db
